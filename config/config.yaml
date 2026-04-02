@@ -1,0 +1,16 @@
+paths:
+  data_path: 'data/cuisine_updated.csv'
+  model_path: 'models/word2vec.model'
+
+nlp:
+  spacy_model: "en_core_web_sm"
+  exclude_words: ['cup','wash','clean','nicely','dice','raw','gram','indian','teaspoon','tablespoon',
+    'chop','inch','dry','fresh','grate','powder','salt','chilli','masala','green','turmeric','oil','water',
+    'finely','jeera','cumin','taste','elaichi','clove','garam','hing','sugar','haldi','mustard','cut',
+    'paste','red','black','ingredient','pinch','slice']
+
+model_params:
+  vector_size: 100
+  window: 5
+  min_count: 1
+  epochs: 10
